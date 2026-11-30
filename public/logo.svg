@@ -1,0 +1,37 @@
+<svg width="350" height="95" viewBox="0 0 350 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="asicCyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Letter A -->
+  <path d="M 14 62 L 38 12 L 62 62 M 24 43 L 52 43" stroke="url(#asicCyanGrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Letter S -->
+  <path d="M 112 20 C 112 10, 80 10, 80 24 C 80 42, 114 37, 114 51 C 114 65, 78 65, 78 54" stroke="url(#asicCyanGrad)" stroke-width="9" stroke-linecap="round" fill="none" />
+
+  <!-- Letter I -->
+  <path d="M 128 14 L 128 62" stroke="url(#asicCyanGrad)" stroke-width="9" stroke-linecap="round" />
+
+  <!-- Globe Grid inside C (Sphere) -->
+  <g stroke="#94A3B8" stroke-width="2.2" opacity="0.85">
+    <circle cx="192" cy="33" r="23" fill="none" />
+    <line x1="169" y1="33" x2="215" y2="33" />
+    <line x1="192" y1="10" x2="192" y2="56" />
+    <ellipse cx="192" cy="33" rx="12" ry="23" fill="none" />
+    <ellipse cx="192" cy="33" rx="23" ry="11" fill="none" />
+  </g>
+
+  <!-- C Stand holding Globe -->
+  <path d="M 174 13 C 142 24, 142 55, 179 66 L 188 76 M 172 76 L 204 76 M 188 67 L 188 76" stroke="url(#asicCyanGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  <!-- Global Compass Accent -->
+  <circle cx="218" cy="18" r="4" fill="#F59E0B" />
+
+  <!-- TRADELINK Subtitle -->
+  <text x="12" y="80" fill="#FFFFFF" font-size="15" font-family="system-ui, -apple-system, sans-serif" font-weight="800" letter-spacing="2.8">TRADELINK</text>
+  <text x="165" y="80" fill="#00D4FF" font-size="9" font-family="system-ui, -apple-system, sans-serif" font-weight="700" letter-spacing="1">PVT. LTD.</text>
+  <text x="12" y="93" fill="#94A3B8" font-size="7.5" font-family="system-ui, -apple-system, sans-serif" font-weight="600" letter-spacing="0.8">GLOBAL SOURCING &amp; MERCHANT EXPORTS</text>
+</svg>

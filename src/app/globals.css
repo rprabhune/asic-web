@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 15, 23, 42;
+  --background-start-rgb: 248, 250, 252;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: #ffffff;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+
+@keyframes tradeDashForward {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tradeDashReverse {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 240;
+  }
+}
+
+@keyframes planeFlightMotion {
+  0%, 100% {
+    transform: translate(110px, 98px) rotate(-14deg);
+  }
+  50% {
+    transform: translate(135px, 86px) rotate(-11deg);
+  }
+}
+
+@keyframes shipBobPacific {
+  0%, 100% {
+    transform: translate(90px, 315px) scale(0.85) translateY(0px);
+  }
+  50% {
+    transform: translate(90px, 315px) scale(0.85) translateY(-3.5px);
+  }
+}
+
+@keyframes shipBobIndian {
+  0%, 100% {
+    transform: translate(645px, 395px) scale(0.85) translateY(0px);
+  }
+  50% {
+    transform: translate(645px, 395px) scale(0.85) translateY(-4px);
+  }
+}
+
+@keyframes shipBobEastAsia {
+  0%, 100% {
+    transform: translate(945px, 280px) scale(0.85) translateY(0px);
+  }
+  50% {
+    transform: translate(945px, 280px) scale(0.85) translateY(-3px);
+  }
+}
+
+@keyframes wakeGlowPulse {
+  0%, 100% {
+    opacity: 0.45;
+    stroke-width: 2px;
+  }
+  50% {
+    opacity: 1;
+    stroke-width: 3.5px;
+  }
+}
+
+.anim-trade-dash-1 {
+  animation: tradeDashReverse 6s linear infinite;
+}
+
+.anim-trade-dash-2 {
+  animation: tradeDashForward 5s linear infinite;
+}
+
+.anim-trade-dash-3 {
+  animation: tradeDashReverse 8s linear infinite;
+}
+
+.anim-trade-dash-4 {
+  animation: tradeDashForward 6.5s linear infinite;
+}
+
+.anim-trade-dash-5 {
+  animation: tradeDashReverse 7s linear infinite;
+}
+
+.anim-plane-fly {
+  animation: planeFlightMotion 6s ease-in-out infinite;
+}
+
+.anim-ship-pacific {
+  animation: shipBobPacific 4.5s ease-in-out infinite;
+}
+
+.anim-ship-indian {
+  animation: shipBobIndian 5s ease-in-out infinite 1s;
+}
+
+.anim-ship-asia {
+  animation: shipBobEastAsia 5.5s ease-in-out infinite 2s;
+}
+
+.anim-wake-pulse {
+  animation: wakeGlowPulse 2.2s ease-in-out infinite;
+}
+
+.animate-dash-flow {
+  animation: dash 20s linear infinite;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080e1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3158;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d4ff;
+}
