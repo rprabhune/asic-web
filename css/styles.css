@@ -1101,3 +1101,90 @@ img, svg {
   color: #FFFFFF;
   transform: translateY(-2px);
 }
+
+/* ==========================================================================
+   Product Visual Banner & Export Corridor Pills
+   ========================================================================== */
+.product-banner-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  background: #060D1E;
+}
+
+.product-banner-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .product-banner-wrap img,
+.product-banner-wrap:hover img {
+  transform: scale(1.03);
+}
+
+.product-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3, 7, 18, 0.12) 0%, rgba(3, 7, 18, 0.0) 50%, rgba(3, 7, 18, 0.88) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  pointer-events: none;
+}
+
+.product-banner-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.product-banner-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(6, 13, 30, 0.82);
+  border: 1px solid rgba(245, 158, 11, 0.55);
+  color: var(--trade-gold-light);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.product-banner-caption {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #E2E8F0;
+}
+
+.corridor-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+}
+
+.corridor-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(14, 27, 56, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  color: #CBD5E1;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
