@@ -187,7 +187,7 @@ img, svg {
   display: none;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .utility-bar {
     display: block;
     background: #02050E;
@@ -201,12 +201,14 @@ img, svg {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 1rem;
   }
 
   .utility-links {
     display: flex;
     align-items: center;
     gap: 1.5rem;
+    white-space: nowrap;
   }
 
   .utility-links a:hover {
@@ -1032,4 +1034,70 @@ img, svg {
 
 .mobile-nav-link:hover, .mobile-nav-link:active {
   color: var(--trade-cyan);
+}
+
+/* ==========================================================================
+   Social & Direct Messaging Links (Contact Page)
+   ========================================================================== */
+.social-channels-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+@media (min-width: 480px) {
+  .social-channels-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem 0.9rem;
+  background: rgba(6, 13, 30, 0.85);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: #E2E8F0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.social-btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.social-btn-sub {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.social-btn.whatsapp:hover {
+  border-color: #25D366;
+  background: rgba(37, 211, 102, 0.12);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.social-btn.instagram:hover {
+  border-color: #E4405F;
+  background: rgba(228, 64, 95, 0.12);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.social-btn.facebook:hover {
+  border-color: #1877F2;
+  background: rgba(24, 119, 242, 0.12);
+  color: #FFFFFF;
+  transform: translateY(-2px);
 }
