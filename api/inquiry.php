@@ -31,12 +31,14 @@ if (!empty($data['company_website_url'])) {
 }
 
 // Sanitize inputs
-$name    = htmlspecialchars(strip_tags($data['name'] ?? ''));
-$email   = filter_var($data['email'] ?? '', FILTER_SANITIZE_EMAIL);
-$company = htmlspecialchars(strip_tags($data['company'] ?? ''));
-$product = htmlspecialchars(strip_tags($data['product'] ?? 'Groundnut Oil'));
-$volume  = htmlspecialchars(strip_tags($data['volume'] ?? ''));
-$port    = htmlspecialchars(strip_tags($data['destinationPort'] ?? ''));
+$name     = htmlspecialchars(strip_tags($data['name'] ?? ''));
+$email    = filter_var($data['email'] ?? '', FILTER_SANITIZE_EMAIL);
+$company  = htmlspecialchars(strip_tags($data['company'] ?? ''));
+$phone    = htmlspecialchars(strip_tags($data['phone'] ?? 'Not specified'));
+$product  = htmlspecialchars(strip_tags($data['product'] ?? 'Groundnut Oil'));
+$volume   = htmlspecialchars(strip_tags($data['volume'] ?? ''));
+$port     = htmlspecialchars(strip_tags($data['destinationPort'] ?? ''));
+$message  = htmlspecialchars(strip_tags($data['message'] ?? ''));
 $quoteRef = htmlspecialchars(strip_tags($data['quoteRef'] ?? 'ATL/QT/501-' . rand(100, 999)));
 
 if (empty($name) || empty($email) || empty($company)) {
@@ -45,8 +47,12 @@ if (empty($name) || empty($email) || empty($company)) {
     exit;
 }
 
-// Store submission to data/inquiries.json
-$storageFile = __DIR__ . '/../data/inquiries.json';
+// Store submission to data/inquiries.json (auto-create data/ if missing)
+$dataDir = __DIR__ . '/../data';
+if (!is_dir($dataDir)) {
+    @mkdir($dataDir, 0755, true);
+}
+$storageFile = $dataDir . '/inquiries.json';
 $inquiries = [];
 
 if (file_exists($storageFile)) {
@@ -59,9 +65,11 @@ $record = [
     'name' => $name,
     'email' => $email,
     'company' => $company,
+    'phone' => $phone,
     'product' => $product,
     'volume' => $volume,
     'destinationPort' => $port,
+    'message' => $message,
     'timestamp' => date('c'),
     'ip' => $_SERVER['REMOTE_ADDR'] ?? 'Unknown'
 ];
