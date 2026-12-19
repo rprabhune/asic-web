@@ -593,7 +593,7 @@ img, svg {
   font-size: clamp(1.55rem, 4vw, 2.25rem);
   font-weight: 800;
   color: #FFFFFF;
-  margin-top: 0.75rem;
+  margin-top: 0;
   line-height: 1.25;
 }
 
